@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Познакомься с JavaScript и создай свой первый интерактивный сайт.">
+    <title>JS Старт — начни создавать</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="JS Старт — на главную">
+            <span class="brand-mark">JS</span>
+            <span>код начинается здесь</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span class="sr-only">Открыть меню</span>
+            <span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+            <a href="#learn">Что внутри</a>
+            <a href="#play">Попробовать</a>
+            <a class="nav-cta" href="#play">Начать бесплатно <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section-wrap" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> ТВОЙ ПЕРВЫЙ ШАГ В ВЕБ-РАЗРАБОТКУ</p>
+                <h1>Сделай сайт<br>по-настоящему <span>живым.</span></h1>
+                <p class="hero-text">JavaScript превращает обычные страницы в интерактивные проекты. Начни с простого — и постепенно создавай больше.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#play">Попробовать JavaScript <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="#learn">С чего начать?</a>
+                </div>
+                <div class="hero-note">
+                    <div class="avatar-stack" aria-hidden="true"><span>А</span><span>М</span><span>И</span></div>
+                    <p><strong>Понятно с нуля</strong><br>Без сложных слов и лишней теории</p>
+                </div>
+            </div>
+
+            <div class="code-window" aria-label="Пример кода JavaScript">
+                <div class="window-top">
+                    <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <span>первый-шаг.js</span>
+                    <span class="window-language">JS</span>
+                </div>
+                <div class="code-content">
+                    <div class="code-line"><span class="line-number">1</span><code><span class="code-purple">const</span> <span class="code-blue">идея</span> = <span class="code-yellow">"твой сайт"</span>;</code></div>
+                    <div class="code-line"><span class="line-number">2</span><code><span class="code-purple">const</span> <span class="code-blue">действие</span> = () =&gt; {</code></div>
+                    <div class="code-line"><span class="line-number">3</span><code>&nbsp;&nbsp;<span class="code-green">сделатьИнтерактивным</span>(<span class="code-blue">идея</span>);</code></div>
+                    <div class="code-line"><span class="line-number">4</span><code>};</code></div>
+                    <div class="code-line"><span class="line-number">5</span><code><span class="code-green">действие</span>(); <span class="code-comment">// магия начинается</span></code></div>
+                </div>
+                <div class="code-status"><span></span> Всё готово к запуску</div>
+                <div class="floating-badge"><span aria-hidden="true">✦</span> Твой первый код</div>
+            </div>
+            <span class="hero-decoration decoration-one" aria-hidden="true">✳</span>
+            <span class="hero-decoration decoration-two" aria-hidden="true">·</span>
+        </section>
+
+        <section class="learn-section section-wrap" id="learn">
+            <div class="section-heading">
+                <p class="eyebrow">ПРОСТО И ПО ДЕЛУ</p>
+                <h2>Всё начинается с <span>трёх вещей</span></h2>
+                <p>Три варианта для каждой темы — сравнивай и пробуй на практике.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span class="feature-icon icon-lime" aria-hidden="true">01</span>
+                    <h3>Переменные</h3>
+                    <p>Сохраняй текст, числа и любые данные, которые понадобятся твоему проекту.</p>
+                    <ul class="example-list">
+                        <li><span>Текст</span><code>const greeting = "Привет";</code></li>
+                        <li><span>Число</span><code>let score = 0;</code></li>
+                        <li><span>Список</span><code>const colors = ["синий", "зелёный"];</code></li>
+                    </ul>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon icon-blue" aria-hidden="true">02</span>
+                    <h3>Функции</h3>
+                    <p>Собирай команды в удобные блоки и запускай их, когда это нужно.</p>
+                    <ul class="example-list">
+                        <li><span>Обычная</span><code>function sayHi() { return "Привет"; }</code></li>
+                        <li><span>Стрелочная</span><code>const double = (n) =&gt; n * 2;</code></li>
+                        <li><span>С параметром</span><code>function greet(name) { return name; }</code></li>
+                    </ul>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon icon-peach" aria-hidden="true">03</span>
+                    <h3>События</h3>
+                    <p>Реагируй на клики, ввод текста и действия пользователя на странице.</p>
+                    <ul class="example-list">
+                        <li><span>Клик</span><code>button.addEventListener("click", sayHi);</code></li>
+                        <li><span>Ввод текста</span><code>field.addEventListener("input", update);</code></li>
+                        <li><span>Отправка формы</span><code>form.addEventListener("submit", save);</code></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="play-section" id="play">
+            <div class="play-inner section-wrap">
+                <div class="play-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> ТЕПЕРЬ ТВОЯ ОЧЕРЕДЬ</p>
+                    <h2>Нажми на кнопку.<br><span>Это уже JavaScript.</span></h2>
+                    <p>Каждый клик меняет число на странице. Никакой магии — только небольшой скрипт, который реагирует на твои действия.</p>
+                    <button class="copy-button" id="copy-code" type="button">
+                        <span aria-hidden="true">⌘</span> Скопировать пример
+                    </button>
+                    <span class="copy-message" id="copy-message" role="status" aria-live="polite"></span>
+                </div>
+                <div class="counter-card">
+                    <div class="counter-top"><span class="live-dot"></span> ЖИВОЙ ПРИМЕР <span class="counter-label">интерактив</span></div>
+                    <p class="counter-caption">Счётчик кликов</p>
+                    <output class="counter-value" id="counter-value" aria-live="polite">0</output>
+                    <div class="counter-controls">
+                        <button class="counter-button counter-minus" id="decrement" type="button" aria-label="Уменьшить число">−</button>
+                        <button class="counter-button counter-plus" id="increment" type="button" aria-label="Увеличить число">+</button>
+                    </div>
+                    <button class="reset-button" id="reset-counter" type="button">Начать сначала</button>
+                    <div class="counter-code"><span>const</span> счётчик = <strong id="counter-code-value">0</strong>;</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">JS</span><span>код начинается здесь</span></a>
+        <p>Сделано, чтобы начать. <span aria-hidden="true">✳</span></p>
+        <a class="back-to-top" href="#home">Наверх ↑</a>
+    </footer>
+</body>
+</html>
